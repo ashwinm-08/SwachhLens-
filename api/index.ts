@@ -4,13 +4,13 @@ import {
   MOCK_INCIDENT_CLUSTERS, 
   INITIAL_PRIORITY_WEIGHTS, 
   MOCK_FIELD_CREWS 
-} from '../src/data/mockData.ts';
+} from '../src/data/mockData';
 import { 
   calculatePriorityScore, 
   generateSmartRecommendation, 
   simulateAIVisionAnalysis,
   getDistanceMeters
-} from '../src/services/aiEngine.ts';
+} from '../src/services/aiEngine';
 import type { 
   IncidentCluster, 
   PriorityWeights, 
@@ -18,7 +18,7 @@ import type {
   CitizenReport,
   WasteCategory,
   WasteVolumeCategory
-} from '../src/types/index.ts';
+} from '../src/types/index';
 
 const app = express();
 
